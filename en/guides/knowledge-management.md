@@ -129,8 +129,8 @@ From Obsidian content to public knowledge base:
 
 1. Finish content in the appropriate Vault folder (Obsidian format)
 2. Reformat to Mintlify doc format (frontmatter + MDX syntax)
-3. Save under the right subfolder of `webkb/docs/`
-4. Update the navigation config in `webkb/mint.json`
+3. Save the Chinese version under the right subfolder of `webkb/zh/` and the English version under the same path in `webkb/en/` (every page needs both)
+4. Update both the zh and en navigation in `webkb/docs.json`
 5. Git commit & push → Mintlify auto-deploys
 
 A daily 7 AM automation scans `webkb/drafts/`, compiles pending drafts, and pushes them. To trigger manually:
