@@ -128,8 +128,8 @@ Obsidian 内容到公开知识库的发布路径：
 
 1. 在 Vault 的对应目录完成内容（Obsidian 格式）
 2. 整理为 Mintlify 文档格式（frontmatter + MDX 语法）
-3. 存入 `webkb/docs/` 对应子目录
-4. 更新 `webkb/mint.json` 的 navigation 配置
+3. 中文版存入 `webkb/zh/` 对应子目录，英文版存入 `webkb/en/` 的相同路径（每个页面都需中英两版）
+4. 更新 `webkb/docs.json` 的 zh / en 双 navigation 配置
 5. Git commit & push → Mintlify 自动部署
 
 每天早上 7 点有自动化任务扫描 `webkb/drafts/` 目录，将待发布草稿编译并推送。如需手动触发，运行：
